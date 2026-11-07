@@ -15,7 +15,7 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "libpag",
-            url: "https://github.com/libpag/pag-mac/releases/download/4.5.101/libpag_4.5.101_macOS_arm64_x86_64.zip",
-            checksum: "aa12bf583ca099f205dd1fb68566036408db3d187d8b272f60a5b13d9dbd9818")
+            url: "https://github.com/libpag/pag-mac/releases/download/4.4.76/libpag_4.4.76_macOS_arm64_x86_64.zip",
+            checksum: "14c61f678c5a164fd345aa65d98840bf0657d82a9994b67dad0d7b9e2e5f9fce")
     ]
 )
